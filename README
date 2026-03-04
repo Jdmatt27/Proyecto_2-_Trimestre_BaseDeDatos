@@ -1,0 +1,45 @@
+README Base de Datos FURBO
+En este README se recoge la información principal del proyecto de base de datos del grupo FURBO,
+siguiendo lo solicitado en la rúbrica: Modelo Entidad Relación, Modelo Lógico y Modelo Físico, además de los scripts DDL y DML.
+
+1. Modelo Entidad Relación (E-R)
+
+El modelo Entidad Relación se encuentra en la imagen base de datos.png y ha sido realizado con Draw.io.
+El archivo editable está disponible en base de datos.drawio (página 1).
+
+En el modelo se representan entidades, atributos y relaciones, incluyendo:
+
+Atributo multivaluado (teléfonos del club).
+
+Relaciones con distintas cardinalidades (1:1, 1:N y N:M).
+
+Atributo derivado (ej. edad), calculado mediante consulta y no almacenado.
+
+2. Modelo Lógico
+
+El modelo lógico (transformación a tablas) se encuentra en la página 2 del archivo base de datos.drawio.
+
+3. Modelo Físico e implementación SQL
+
+La implementación física se encuentra en los scripts:
+
+furbo.ddl: creación de la base de datos y tablas, restricciones e integridad (PK, FK, NOT NULL, UNIQUE, DEFAULT),
+e inclusión de comandos DDL requeridos (CREATE, ALTER, DROP, TRUNCATE, RENAME).
+
+furbo.dml: manipulación de datos (INSERT, UPDATE, DELETE) con datos coherentes.
+
+Scripts auxiliares:
+
+borrar_datos_dml.sql: elimina los registros sin borrar las tablas.
+
+borrar_tablas_ddl.sql: elimina las tablas y permite reiniciar la base de datos.
+
+4. Ejecución (DBeaver / MySQL Workbench)
+
+Ejecutar furbo.ddl
+
+Ejecutar furbo.dml.
+
+(Opcional) Para reiniciar:
+
+Ejecutar borrar_datos_dml.sql o borrar_tablas_ddl.sql.

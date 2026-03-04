@@ -1,0 +1,24 @@
+-- =========================================
+-- Archivo: borrar_datos_dml.sql
+-- Borra TODOS los datos (sin borrar tablas)
+-- =========================================
+
+-- Hijos primero para no romper FK
+DELETE FROM PARTIDO;
+DELETE FROM JUGADOR_PREMIO;
+DELETE FROM TORNEO_CLUB;
+
+DELETE FROM CLASIFICACION;
+DELETE FROM JORNADA;
+
+DELETE FROM CLUB_TELEFONO;
+DELETE FROM DIRECTIVA;
+DELETE FROM ENTRENADOR;
+DELETE FROM JUGADOR;
+
+DELETE FROM PREMIO;
+DELETE FROM TORNEO;
+DELETE FROM ARBITRO;
+
+DELETE FROM LIGA;
+DELETE FROM CLUB;
