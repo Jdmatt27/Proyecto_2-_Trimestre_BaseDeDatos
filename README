@@ -30,9 +30,9 @@ furbo.dml: manipulación de datos (INSERT, UPDATE, DELETE) con datos coherentes.
 
 Scripts auxiliares:
 
-borrar_datos_dml.sql: elimina los registros sin borrar las tablas.
+borrardatos.dml: elimina los registros sin borrar las tablas.
 
-borrar_tablas_ddl.sql: elimina las tablas y permite reiniciar la base de datos.
+borrartablas.ddl: elimina las tablas y permite reiniciar la base de datos.
 
 4. Ejecución (DBeaver / MySQL Workbench)
 
